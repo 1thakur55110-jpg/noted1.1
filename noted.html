@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Eatery Timings</title>
+    <!-- Use the Inter font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Load Tailwind CSS from CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header Section -->
+    <header class="bg-indigo-600 shadow-lg py-6 px-4 sm:px-6 lg:px-8 text-white">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <h1 class="text-3xl font-bold tracking-tight">Campus Eatery Timings</h1>
+            <!-- Optional: You could add a simple navigation or a date here -->
+        </div>
+    </header>
+
+    <!-- Main Content Section -->
+    <main class="py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+
+            <!-- Eatery Card 1: The Daily Grind -->
+            <div class="bg-white rounded-xl shadow-md p-6 transform transition-transform hover:scale-105">
+                <h2 class="text-2xl font-bold mb-2 text-indigo-700">The Daily Grind</h2>
+                <p class="text-sm text-gray-500 mb-4">Your go-to spot for coffee and snacks.</p>
+                <div class="space-y-2">
+                    <div class="flex items-center">
+                        <span class="font-semibold w-24">Mon - Fri:</span>
+                        <span>7:00 AM - 9:00 PM</span>
+                    </div>
+                    <div class="flex items-center">
+                        <span class="font-semibold w-24">Sat - Sun:</span>
+                        <span>8:00 AM - 6:00 PM</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Eatery Card 2: Campus Grill -->
+            <div class="bg-white rounded-xl shadow-md p-6 transform transition-transform hover:scale-105">
+                <h2 class="text-2xl font-bold mb-2 text-indigo-700">Campus Grill</h2>
+                <p class="text-sm text-gray-500 mb-4">Burgers, fries, and daily specials.</p>
+                <div class="space-y-2">
+                    <div class="flex items-center">
+                        <span class="font-semibold w-24">Mon - Sun:</span>
+                        <span>11:00 AM - 10:00 PM</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Eatery Card 3: Salad Bowl -->
+            <div class="bg-white rounded-xl shadow-md p-6 transform transition-transform hover:scale-105">
+                <h2 class="text-2xl font-bold mb-2 text-indigo-700">Salad Bowl</h2>
+                <p class="text-sm text-gray-500 mb-4">Fresh and healthy salads made to order.</p>
+                <div class="space-y-2">
+                    <div class="flex items-center">
+                        <span class="font-semibold w-24">Mon - Fri:</span>
+                        <span>10:30 AM - 3:00 PM</span>
+                    </div>
+                    <div class="flex items-center">
+                        <span class="font-semibold w-24">Sat - Sun:</span>
+                        <span class="text-red-600">Closed</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Eatery Card 4: Pizza Place -->
+            <div class="bg-white rounded-xl shadow-md p-6 transform transition-transform hover:scale-105">
+                <h2 class="text-2xl font-bold mb-2 text-indigo-700">Pizza Place</h2>
+                <p class="text-sm text-gray-500 mb-4">Pizza by the slice or a whole pie.</p>
+                <div class="space-y-2">
+                    <div class="flex items-center">
+                        <span class="font-semibold w-24">Mon - Sun:</span>
+                        <span>11:00 AM - 12:00 AM</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Add more eatery cards here following the same structure -->
+            
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-800 text-gray-400 py-6 px-4 sm:px-6 lg:px-8 mt-12">
+        <div class="max-w-7xl mx-auto text-center">
+            <p>&copy; <span id="current-year"></span> Campus Eatery Timings. Built with ❤️</p>
+        </div>
+    </footer>
+    <script>
+        // Get the current year and display it in the footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+
+</body>
+</html>
